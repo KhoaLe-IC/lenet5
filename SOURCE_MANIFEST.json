@@ -1,0 +1,274 @@
+{
+  "top": "Lenet5_Top",
+  "dependencies": {
+    "Argmax": [],
+    "Conv1_Layer": [
+      "Processing_Element",
+      "Window_Generator_3x3"
+    ],
+    "Conv2_Layer": [
+      "Multi_Channel_PE_6",
+      "Window_Generator_3x3"
+    ],
+    "Conv_Weights_ROM": [],
+    "FC1_Layer": [],
+    "FC1_Top": [
+      "FC1_Layer",
+      "FC_Input_Buffer",
+      "Single_Port_ROM"
+    ],
+    "FC2_Top": [
+      "FC_General_Layer",
+      "FC_Intermediate_Buffer",
+      "Single_Port_ROM"
+    ],
+    "FC3_Top": [
+      "FC_General_Layer",
+      "FC_Intermediate_Buffer",
+      "Single_Port_ROM"
+    ],
+    "FC_General_Layer": [],
+    "FC_Input_Buffer": [],
+    "FC_Intermediate_Buffer": [],
+    "Layer1_Top": [
+      "Conv1_Layer",
+      "Max_Pool1",
+      "ReLU"
+    ],
+    "Layer2_Top": [
+      "Conv2_Layer",
+      "Max_Pool1"
+    ],
+    "Lenet5_Top": [
+      "Argmax",
+      "Conv_Weights_ROM",
+      "FC1_Top",
+      "FC2_Top",
+      "FC3_Top",
+      "Layer1_Top",
+      "Layer2_Top"
+    ],
+    "Max_Pool1": [],
+    "Multi_Channel_PE_6": [
+      "Processing_Element"
+    ],
+    "Pipelined_Adder_Tree": [],
+    "Processing_Element": [
+      "Pipelined_Adder_Tree"
+    ],
+    "ReLU": [],
+    "Single_Port_ROM": [],
+    "Window_Generator_3x3": []
+  },
+  "files": [
+    {
+      "file": "rtl/Argmax.v",
+      "source": "HDL/DO AN/Lenet-5/Lenet-5.srcs/sources_1/new/Argmax.v",
+      "source_sha256": "ce1a8332d4bcdd17ed6f6d5855ceedc55e7ca5d471a4b95aab7a0b2ce58b1b93",
+      "sha256": "ce1a8332d4bcdd17ed6f6d5855ceedc55e7ca5d471a4b95aab7a0b2ce58b1b93",
+      "change": "Copied unchanged."
+    },
+    {
+      "file": "rtl/Conv1_Layer.v",
+      "source": "HDL/DO AN/Lenet-5/Lenet-5.srcs/sources_1/new/Conv1_Layer.v",
+      "source_sha256": "2537d1973ba3dc36717d897f8027af40859fde33dc24b3471cb2d310ed5e5b02",
+      "sha256": "2537d1973ba3dc36717d897f8027af40859fde33dc24b3471cb2d310ed5e5b02",
+      "change": "Copied unchanged."
+    },
+    {
+      "file": "rtl/Conv2_Layer.v",
+      "source": "HDL/DO AN/Lenet-5/Lenet-5.srcs/sources_1/new/Conv2_Layer.v",
+      "source_sha256": "da9d34a45a27da6e5cd4dc4cd1c2645a31fe6fb3a517df9348f3881a70f4b8a2",
+      "sha256": "da9d34a45a27da6e5cd4dc4cd1c2645a31fe6fb3a517df9348f3881a70f4b8a2",
+      "change": "Copied unchanged."
+    },
+    {
+      "file": "rtl/Conv_Weights_ROM.v",
+      "source": "HDL/DO AN/Lenet-5/Lenet-5.srcs/sources_1/new/Conv_Weights_ROM.v",
+      "source_sha256": "7920f66624ec2c53142f80c525eb94cf55c5bf46d273fb9bb9601c71933ebee6",
+      "sha256": "e21df4426477a385cac9205a11abee6b46d598527515d7151aab1b0ef6c8e2dc",
+      "change": "Simulation data path changed to ./; logic unchanged."
+    },
+    {
+      "file": "rtl/FC1_Layer.v",
+      "source": "HDL/DO AN/Lenet-5/Lenet-5.srcs/sources_1/new/FC1_Layer.v",
+      "source_sha256": "d53c293d57554f8c59120ef26076a44b1de8e3b0a67689a5a39775f71fe75cd8",
+      "sha256": "d53c293d57554f8c59120ef26076a44b1de8e3b0a67689a5a39775f71fe75cd8",
+      "change": "Copied unchanged."
+    },
+    {
+      "file": "rtl/FC1_Top.v",
+      "source": "HDL/DO AN/Lenet-5/Lenet-5.srcs/sources_1/new/FC1_Top.v",
+      "source_sha256": "2b1ffb7fc4b478739557dea9efc6d7422166a2ae05bdd370fc0157a4e95d5543",
+      "sha256": "2b1ffb7fc4b478739557dea9efc6d7422166a2ae05bdd370fc0157a4e95d5543",
+      "change": "Copied unchanged."
+    },
+    {
+      "file": "rtl/FC2_Top.v",
+      "source": "HDL/DO AN/Lenet-5/Lenet-5.srcs/sources_1/new/FC2_Top.v",
+      "source_sha256": "34bc80ec0704085fba3bf964bf25149bef65fa385a330633205e92f142eeb322",
+      "sha256": "34bc80ec0704085fba3bf964bf25149bef65fa385a330633205e92f142eeb322",
+      "change": "Copied unchanged."
+    },
+    {
+      "file": "rtl/FC3_Top.v",
+      "source": "HDL/DO AN/Lenet-5/Lenet-5.srcs/sources_1/new/FC3_Top.v",
+      "source_sha256": "33f4bfad087dcbd8e7d1ff1ba8a5d585acf3c614a83d3bd4b8ace8904ddb23b0",
+      "sha256": "33f4bfad087dcbd8e7d1ff1ba8a5d585acf3c614a83d3bd4b8ace8904ddb23b0",
+      "change": "Copied unchanged."
+    },
+    {
+      "file": "rtl/FC_General_Layer.v",
+      "source": "HDL/DO AN/Lenet-5/Lenet-5.srcs/sources_1/new/FC_General_Layer.v",
+      "source_sha256": "0df506ef53683d24fbce79ffd0dc51699d6eb4e15d158a802a104deadde4a5ec",
+      "sha256": "0df506ef53683d24fbce79ffd0dc51699d6eb4e15d158a802a104deadde4a5ec",
+      "change": "Copied unchanged."
+    },
+    {
+      "file": "rtl/FC_Input_Buffer.v",
+      "source": "HDL/DO AN/Lenet-5/Lenet-5.srcs/sources_1/new/FC_Input_Buffer.v",
+      "source_sha256": "1b704dcdb610f7bdafc7ef273ef7f2bd3ca2b0e0956baefdcda7e7603027d8e2",
+      "sha256": "1b704dcdb610f7bdafc7ef273ef7f2bd3ca2b0e0956baefdcda7e7603027d8e2",
+      "change": "Copied unchanged."
+    },
+    {
+      "file": "rtl/FC_Intermediate_Buffer.v",
+      "source": "HDL/DO AN/Lenet-5/Lenet-5.srcs/sources_1/new/FC_Intermediate_Buffer.v",
+      "source_sha256": "9ca7ac73c5c05edf5c357b387477ab409805cae797960e2df99135ce5aa4d168",
+      "sha256": "9ca7ac73c5c05edf5c357b387477ab409805cae797960e2df99135ce5aa4d168",
+      "change": "Copied unchanged."
+    },
+    {
+      "file": "rtl/Layer1_Top.v",
+      "source": "HDL/DO AN/Lenet-5/Lenet-5.srcs/sources_1/new/Layer1_Top.v",
+      "source_sha256": "b645c728633f39f8b681e88c07746d46494a7b129123a2a9d2ef873ee7267319",
+      "sha256": "b645c728633f39f8b681e88c07746d46494a7b129123a2a9d2ef873ee7267319",
+      "change": "Copied unchanged."
+    },
+    {
+      "file": "rtl/Layer2_Top.v",
+      "source": "HDL/DO AN/Lenet-5/Lenet-5.srcs/sources_1/new/Layer2_Top.v",
+      "source_sha256": "bbf640a6940b12632eb10fe942b8bb6f91d6cde7df5f6a86010cd78a01bf13d7",
+      "sha256": "bbf640a6940b12632eb10fe942b8bb6f91d6cde7df5f6a86010cd78a01bf13d7",
+      "change": "Copied unchanged."
+    },
+    {
+      "file": "rtl/Lenet5_Top.v",
+      "source": "HDL/DO AN/Lenet-5/Lenet-5.srcs/sources_1/new/Lenet5_Top.v",
+      "source_sha256": "c5b5934944f2162c7699aa02f34807eac1d7cabb8d2fc913613ced6fe3ad7f1d",
+      "sha256": "c5b5934944f2162c7699aa02f34807eac1d7cabb8d2fc913613ced6fe3ad7f1d",
+      "change": "Copied unchanged."
+    },
+    {
+      "file": "rtl/Max_Pool1.v",
+      "source": "HDL/DO AN/Lenet-5/Lenet-5.srcs/sources_1/new/Max_Pool1.v",
+      "source_sha256": "02fd83dc7aa2cba7af0e5fa956743efe16737f0e1f7198c7ba2b2835e704a89b",
+      "sha256": "02fd83dc7aa2cba7af0e5fa956743efe16737f0e1f7198c7ba2b2835e704a89b",
+      "change": "Copied unchanged."
+    },
+    {
+      "file": "rtl/Multi_Channel_PE_6.v",
+      "source": "HDL/DO AN/Lenet-5/Lenet-5.srcs/sources_1/new/Multi_Channel_PE_6.v",
+      "source_sha256": "dc47a418955b069a7f2e549886a9554bc7697c3c5da3f1250cdf7bd72508dd79",
+      "sha256": "dc47a418955b069a7f2e549886a9554bc7697c3c5da3f1250cdf7bd72508dd79",
+      "change": "Copied unchanged."
+    },
+    {
+      "file": "rtl/Pipelined_Adder_Tree.v",
+      "source": "HDL/DO AN/Lenet-5/Lenet-5.srcs/sources_1/new/Pipelined_Adder_Tree.v",
+      "source_sha256": "9b5b5d5cf72d047a8bc31a22aa84af5b1f113da34583c252be17e46eb8c05656",
+      "sha256": "9b5b5d5cf72d047a8bc31a22aa84af5b1f113da34583c252be17e46eb8c05656",
+      "change": "Copied unchanged."
+    },
+    {
+      "file": "rtl/Processing_Element.v",
+      "source": "HDL/DO AN/Lenet-5/Lenet-5.srcs/sources_1/new/Processing_Element.v",
+      "source_sha256": "e2cf45c8fb9e746c1c101539efec1e52dbfe8267b01fdec59c2cd791180255b6",
+      "sha256": "e2cf45c8fb9e746c1c101539efec1e52dbfe8267b01fdec59c2cd791180255b6",
+      "change": "Copied unchanged."
+    },
+    {
+      "file": "rtl/ReLU.v",
+      "source": "HDL/DO AN/Lenet-5/Lenet-5.srcs/sources_1/new/ReLU.v",
+      "source_sha256": "dacb248c5b1ae8d776010f3a7783a859327837ffb2509652162c068809be194e",
+      "sha256": "dacb248c5b1ae8d776010f3a7783a859327837ffb2509652162c068809be194e",
+      "change": "Copied unchanged."
+    },
+    {
+      "file": "rtl/Single_Port_ROM.v",
+      "source": "HDL/DO AN/Lenet-5/Lenet-5.srcs/sources_1/new/Single_Port_ROM.v",
+      "source_sha256": "eec7c6b18078453a3f47759050357f168018beed57a0e35c4de3aea8261a7544",
+      "sha256": "d10f4206924b9aa7472c50e00d4ad6bd88e603f1d979176703892ffd7ef52a1a",
+      "change": "Simulation data path changed to ./; logic unchanged."
+    },
+    {
+      "file": "rtl/Window_Generator_3x3.v",
+      "source": "HDL/DO AN/Lenet-5/Lenet-5.srcs/sources_1/new/Window_Generator_3x3.v",
+      "source_sha256": "7989a0c59844974dad3412af686180e7dad1cf89bd6dceda7335e56e8a33b499",
+      "sha256": "7989a0c59844974dad3412af686180e7dad1cf89bd6dceda7335e56e8a33b499",
+      "change": "Copied unchanged."
+    },
+    {
+      "file": "tb/Tb_Lenet5_Top.v",
+      "source": "HDL/DO AN/Lenet-5/Lenet-5.srcs/sim_1/new/Tb_Lenet5_Top.v",
+      "source_sha256": "236e5cb6e637f11153c4af604226ac313e1e85b23d700f6820d4d3dc99946598",
+      "sha256": "b6d0bf2a51bf12b3e5eec3e974c5ab36ef7c903a5ef79e6a36b6ac8d557e8003",
+      "change": "Simulation data path changed to ./; logic unchanged."
+    },
+    {
+      "file": "data/conv1_weight.hex",
+      "source": "HDL/DO AN/Lenet-5/Lenet-5.srcs/sources_1/imports/data_export/conv1_weight.hex",
+      "source_sha256": "585aaf23943f941a1818906cbf84c3ea41ac9ed521949b41ac9467a3e4d28722",
+      "sha256": "585aaf23943f941a1818906cbf84c3ea41ac9ed521949b41ac9467a3e4d28722",
+      "change": "Copied unchanged."
+    },
+    {
+      "file": "data/conv2_weight.hex",
+      "source": "HDL/DO AN/Lenet-5/Lenet-5.srcs/sources_1/imports/data_export/conv2_weight.hex",
+      "source_sha256": "34da2a18a73627cd12a172adf9025e07d5952eb7d1c07d782b15fb9531881c1b",
+      "sha256": "34da2a18a73627cd12a172adf9025e07d5952eb7d1c07d782b15fb9531881c1b",
+      "change": "Copied unchanged."
+    },
+    {
+      "file": "data/fc1_weight.hex",
+      "source": "HDL/DO AN/Lenet-5/Lenet-5.srcs/sources_1/imports/data_export/fc1_weight.hex",
+      "source_sha256": "f67f67f00b87a4c151fe0e99251e3ced4aa32e5eb56afd7569bc29d69d867733",
+      "sha256": "f67f67f00b87a4c151fe0e99251e3ced4aa32e5eb56afd7569bc29d69d867733",
+      "change": "Copied unchanged."
+    },
+    {
+      "file": "data/fc2_weight.hex",
+      "source": "HDL/DO AN/Lenet-5/Lenet-5.srcs/sources_1/imports/data_export/fc2_weight.hex",
+      "source_sha256": "a46ce7bc6e7baa4b02171058f1f962d45a23b8ba3fdc219b0c7eef42126500fb",
+      "sha256": "a46ce7bc6e7baa4b02171058f1f962d45a23b8ba3fdc219b0c7eef42126500fb",
+      "change": "Copied unchanged."
+    },
+    {
+      "file": "data/fc3_weight.hex",
+      "source": "HDL/DO AN/Lenet-5/Lenet-5.srcs/sources_1/imports/data_export/fc3_weight.hex",
+      "source_sha256": "c9422bfe8de429107556043f87c8c59b1e81a22c6f53cbb9e7bf39e17a97a445",
+      "sha256": "c9422bfe8de429107556043f87c8c59b1e81a22c6f53cbb9e7bf39e17a97a445",
+      "change": "Copied unchanged."
+    },
+    {
+      "file": "data/input_image_7.hex",
+      "source": "HDL/DO AN/Lenet-5/Lenet-5.srcs/sources_1/imports/data_export/input_image_7.hex",
+      "source_sha256": "a071fe69cb6de4cd6ed871911917a99605630d26d77e4d32b8d6602f6c6c4b80",
+      "sha256": "a071fe69cb6de4cd6ed871911917a99605630d26d77e4d32b8d6602f6c6c4b80",
+      "change": "Copied unchanged."
+    },
+    {
+      "file": "constraints/timing.xdc",
+      "source": "HDL/DO AN/Lenet-5/Lenet-5.srcs/constrs_1/new/timing.xdc",
+      "source_sha256": "a98ef76389a71b2dd242afdc6af04609d591efe81107c052d53501436ea517c0",
+      "sha256": "a98ef76389a71b2dd242afdc6af04609d591efe81107c052d53501436ea517c0",
+      "change": "Copied unchanged."
+    }
+  ],
+  "excluded": [
+    "Bias_ROM.v: not instantiated by Lenet5_Top",
+    "bias hex: not read by the current RTL",
+    "gold outputs and batch datasets: not used by the selected testbench",
+    "Other testbenches, duplicate imports, generated netlists, Vivado caches, runs, logs, checkpoints, practice projects"
+  ]
+}

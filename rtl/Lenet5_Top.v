@@ -1,8 +1,4 @@
 `timescale 1ns / 1ps
-//////////////////////////////////////////////////////////////////////////////////
-// Module Name: Lenet5_Top
-// Fixed: Using simple filenames for Synthesis compatibility.
-//////////////////////////////////////////////////////////////////////////////////
 
 (* DONT_TOUCH = "yes" *)
 module Lenet5_Top(
@@ -14,7 +10,6 @@ module Lenet5_Top(
     output done
 );
 
-    // No paths here, just filenames
     wire [72*6-1:0] convolution1_weights_flattened;
     wire [72*96-1:0] convolution2_weights_flattened;
 

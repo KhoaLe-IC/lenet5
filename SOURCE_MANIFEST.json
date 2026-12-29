@@ -72,29 +72,29 @@
       "file": "rtl/Conv1_Layer.v",
       "source": "HDL/DO AN/Lenet-5/Lenet-5.srcs/sources_1/new/Conv1_Layer.v",
       "source_sha256": "2537d1973ba3dc36717d897f8027af40859fde33dc24b3471cb2d310ed5e5b02",
-      "sha256": "2537d1973ba3dc36717d897f8027af40859fde33dc24b3471cb2d310ed5e5b02",
-      "change": "Copied unchanged."
+      "sha256": "22e53e40332b58f888ee5e143076776689ed5be1a37622d053ab00d97f0fa824",
+      "change": "Removed revision notes from module header."
     },
     {
       "file": "rtl/Conv2_Layer.v",
       "source": "HDL/DO AN/Lenet-5/Lenet-5.srcs/sources_1/new/Conv2_Layer.v",
       "source_sha256": "da9d34a45a27da6e5cd4dc4cd1c2645a31fe6fb3a517df9348f3881a70f4b8a2",
-      "sha256": "da9d34a45a27da6e5cd4dc4cd1c2645a31fe6fb3a517df9348f3881a70f4b8a2",
-      "change": "Copied unchanged."
+      "sha256": "280b64bce8ca88759713f76edaaf86d28784351bf6d38e48ff3c8a88e2fd4dca",
+      "change": "Removed revision notes from module header."
     },
     {
       "file": "rtl/Conv_Weights_ROM.v",
       "source": "HDL/DO AN/Lenet-5/Lenet-5.srcs/sources_1/new/Conv_Weights_ROM.v",
       "source_sha256": "7920f66624ec2c53142f80c525eb94cf55c5bf46d273fb9bb9601c71933ebee6",
-      "sha256": "e21df4426477a385cac9205a11abee6b46d598527515d7151aab1b0ef6c8e2dc",
-      "change": "Simulation data path changed to ./; logic unchanged."
+      "sha256": "6bd947452b565e47c8b9ecbc371a6d6d02d5b3b66c7a2fc59f1004d7119e3515",
+      "change": "Load weights once by filename and validate simulation data."
     },
     {
       "file": "rtl/FC1_Layer.v",
       "source": "HDL/DO AN/Lenet-5/Lenet-5.srcs/sources_1/new/FC1_Layer.v",
       "source_sha256": "d53c293d57554f8c59120ef26076a44b1de8e3b0a67689a5a39775f71fe75cd8",
-      "sha256": "d53c293d57554f8c59120ef26076a44b1de8e3b0a67689a5a39775f71fe75cd8",
-      "change": "Copied unchanged."
+      "sha256": "4e600fd9602334683fc1104581531b3fda138dba85f470fefc718e293de68d21",
+      "change": "Removed revision notes from module header."
     },
     {
       "file": "rtl/FC1_Top.v",
@@ -121,8 +121,8 @@
       "file": "rtl/FC_General_Layer.v",
       "source": "HDL/DO AN/Lenet-5/Lenet-5.srcs/sources_1/new/FC_General_Layer.v",
       "source_sha256": "0df506ef53683d24fbce79ffd0dc51699d6eb4e15d158a802a104deadde4a5ec",
-      "sha256": "0df506ef53683d24fbce79ffd0dc51699d6eb4e15d158a802a104deadde4a5ec",
-      "change": "Copied unchanged."
+      "sha256": "d412eff1e698f106ad99f8879471db9993cbe61ed9698d9212aa754caa7ac3f8",
+      "change": "Removed revision notes from module header."
     },
     {
       "file": "rtl/FC_Input_Buffer.v",
@@ -142,22 +142,22 @@
       "file": "rtl/Layer1_Top.v",
       "source": "HDL/DO AN/Lenet-5/Lenet-5.srcs/sources_1/new/Layer1_Top.v",
       "source_sha256": "b645c728633f39f8b681e88c07746d46494a7b129123a2a9d2ef873ee7267319",
-      "sha256": "b645c728633f39f8b681e88c07746d46494a7b129123a2a9d2ef873ee7267319",
-      "change": "Copied unchanged."
+      "sha256": "117c50eea72a49f8a14eefa8ae37c87d85f54bd8bb1b547a99f25c322517d594",
+      "change": "Removed revision notes from module header."
     },
     {
       "file": "rtl/Layer2_Top.v",
       "source": "HDL/DO AN/Lenet-5/Lenet-5.srcs/sources_1/new/Layer2_Top.v",
       "source_sha256": "bbf640a6940b12632eb10fe942b8bb6f91d6cde7df5f6a86010cd78a01bf13d7",
-      "sha256": "bbf640a6940b12632eb10fe942b8bb6f91d6cde7df5f6a86010cd78a01bf13d7",
-      "change": "Copied unchanged."
+      "sha256": "1d62ba447e9df1fc2909b7687aee7899eea536ca3236924993d869c34fc92dbc",
+      "change": "Removed revision notes from module header."
     },
     {
       "file": "rtl/Lenet5_Top.v",
       "source": "HDL/DO AN/Lenet-5/Lenet-5.srcs/sources_1/new/Lenet5_Top.v",
       "source_sha256": "c5b5934944f2162c7699aa02f34807eac1d7cabb8d2fc913613ced6fe3ad7f1d",
-      "sha256": "c5b5934944f2162c7699aa02f34807eac1d7cabb8d2fc913613ced6fe3ad7f1d",
-      "change": "Copied unchanged."
+      "sha256": "e6f042211142bc6fabd5ce7b291b3e15746221d4f94ac39b1d1a454824549649",
+      "change": "Removed revision notes from module header."
     },
     {
       "file": "rtl/Max_Pool1.v",
@@ -184,8 +184,8 @@
       "file": "rtl/Processing_Element.v",
       "source": "HDL/DO AN/Lenet-5/Lenet-5.srcs/sources_1/new/Processing_Element.v",
       "source_sha256": "e2cf45c8fb9e746c1c101539efec1e52dbfe8267b01fdec59c2cd791180255b6",
-      "sha256": "e2cf45c8fb9e746c1c101539efec1e52dbfe8267b01fdec59c2cd791180255b6",
-      "change": "Copied unchanged."
+      "sha256": "aa79dab0d220dbc675ed58faaf32f2f5d46cbfa4e5bb480d4a4523c080f5448f",
+      "change": "Removed revision notes from module header."
     },
     {
       "file": "rtl/ReLU.v",
@@ -198,8 +198,8 @@
       "file": "rtl/Single_Port_ROM.v",
       "source": "HDL/DO AN/Lenet-5/Lenet-5.srcs/sources_1/new/Single_Port_ROM.v",
       "source_sha256": "eec7c6b18078453a3f47759050357f168018beed57a0e35c4de3aea8261a7544",
-      "sha256": "d10f4206924b9aa7472c50e00d4ad6bd88e603f1d979176703892ffd7ef52a1a",
-      "change": "Simulation data path changed to ./; logic unchanged."
+      "sha256": "efeb805a57d8f88f615949003ffa7d3637cd07f67f52f4ed774aad0aa8eda371",
+      "change": "Load weights once by filename and validate simulation data."
     },
     {
       "file": "rtl/Window_Generator_3x3.v",
@@ -212,8 +212,8 @@
       "file": "tb/Tb_Lenet5_Top.v",
       "source": "HDL/DO AN/Lenet-5/Lenet-5.srcs/sim_1/new/Tb_Lenet5_Top.v",
       "source_sha256": "236e5cb6e637f11153c4af604226ac313e1e85b23d700f6820d4d3dc99946598",
-      "sha256": "b6d0bf2a51bf12b3e5eec3e974c5ab36ef7c903a5ef79e6a36b6ac8d557e8003",
-      "change": "Simulation data path changed to ./; logic unchanged."
+      "sha256": "bb4db6131d1f8a7fabab921b493ab9fd0e034e1e5f44d6d3a5192858bfac0300",
+      "change": "Drive pixels on falling edges, check input and prediction, count latency in cycles."
     },
     {
       "file": "data/conv1_weight.hex",

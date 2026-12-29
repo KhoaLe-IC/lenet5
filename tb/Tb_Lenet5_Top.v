@@ -1,78 +1,64 @@
-    `timescale 1ns / 1ps
-    //////////////////////////////////////////////////////////////////////////////////
-    // Module Name: Tb_Lenet5_Top
-    // Fixed: Corrected port mapping and added latency measurement.
-    //////////////////////////////////////////////////////////////////////////////////
+`timescale 1ns / 1ps
 
-    module Tb_Lenet5_Top();
+module Tb_Lenet5_Top;
+    localparam PIXELS = 28 * 28;
+    localparam MAX_CYCLES = 200000;
 
-        reg clk;
-        reg reset;
-        reg signed [7:0] pixel_in;
-        reg valid_in;
+    reg clk = 0;
+    reg reset_n = 0;
+    reg valid_in = 0;
+    reg signed [7:0] pixel_in = 0;
+    reg [7:0] image [0:PIXELS-1];
+    wire [3:0] prediction;
+    wire done;
+    integer i;
+    integer cycles = 0;
 
-        wire [3:0] prediction;
-        wire done;
+    Lenet5_Top dut (
+        .clk(clk),
+        .reset(reset_n),
+        .pixel_input(pixel_in),
+        .valid_input(valid_in),
+        .prediction(prediction),
+        .done(done)
+    );
 
-        // --- Memories for Data Loading ---
-        reg [7:0]  img_mem      [0:783]; 
-        
-        Lenet5_Top uut (
-            .clk(clk), 
-            .reset(reset),
-            .pixel_input(pixel_in), 
-            .valid_input(valid_in),
-            .prediction(prediction), 
-            .done(done)
-        );
+    always #5 clk = ~clk;
 
-        always #5 clk = ~clk;
+    initial begin
+        $readmemh("input_image_7.hex", image);
+        repeat (10) @(negedge clk);
+        reset_n = 1;
 
-        localparam DATA_DIR = "./";
-        integer i;
-        integer start_time, end_time, latency_cycles;
-
-        initial begin
-            clk = 0; reset = 0; valid_in = 0; pixel_in = 0;
-            start_time = 0; end_time = 0; latency_cycles = 0;
-
-            $display(">>> Loading Input Image...");
-            $readmemh({DATA_DIR, "input_image_7.hex"}, img_mem);
-
-            #100; reset = 1; #100;
-
-            $display(">>> Starting Image Feed...");
-            @(posedge clk);
-            start_time = $time; // Lưu thời điểm bắt đầu đưa ảnh vào
-            for (i = 0; i < 784; i = i + 1) begin
-                @(posedge clk);
-                pixel_in = img_mem[i];
-                valid_in = 1;
-            end
-            @(posedge clk);
-            valid_in = 0;
-
-            fork
-                begin
-                    wait (done == 1);
-                    end_time = $time; // Lưu thời điểm hoàn thành
-                    latency_cycles = (end_time - start_time) / 10; // Tính số chu kỳ (Period = 10ns)
-                    #10;
-                    $display("-------------------------------------------");
-                    $display(">>> PREDICTION COMPLETED!");
-                    $display(">>> Hardware Result: %d", prediction);
-                    $display(">>> Latency: %d ns", end_time - start_time);
-                    $display(">>> Latency (Clock Cycles): %d", latency_cycles);
-                    $display("-------------------------------------------");
-                    if (prediction == 4'd7) $display(">>> [SUCCESS] Match!");
-                    else $display(">>> [FAILURE] Expected 7, got %d", prediction);
-                    $finish;
-                end
-                begin
-                    #2000000;
-                    $display(">>> [TIMEOUT]");
-                    $finish;
-                end
-            join
+        // Set up each pixel half a cycle before the DUT samples it.
+        for (i = 0; i < PIXELS; i = i + 1) begin
+            @(negedge clk);
+            if (^image[i] === 1'bx)
+                $fatal(1, "Missing or invalid pixel at index %0d", i);
+            valid_in = 1;
+            pixel_in = image[i];
         end
-    endmodule
+        @(negedge clk);
+        valid_in = 0;
+    end
+
+    // Count rising edges from the first accepted pixel through done, inclusive.
+    initial begin
+        wait (valid_in);
+        while (cycles < MAX_CYCLES) begin
+            @(negedge clk);
+            cycles = cycles + 1;
+            if (done) begin
+                if (cycles < PIXELS)
+                    $fatal(1, "Early done after %0d pixels", cycles);
+                if (prediction !== 4'd7)
+                    $fatal(1, "Expected 7, got %0d", prediction);
+                $display("Prediction: %0d", prediction);
+                $display("Latency (Clock Cycles): %0d", cycles);
+                $display("[SUCCESS] Match!");
+                $finish;
+            end
+        end
+        $fatal(1, "No prediction after %0d cycles", MAX_CYCLES);
+    end
+endmodule
